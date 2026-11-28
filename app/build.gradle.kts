@@ -5,8 +5,11 @@ plugins {
 
 android {
     namespace = "com.xm1006.idleguard"
-    compileSdk = 36
-    buildToolsVersion = "36.0.0"
+    compileSdk {
+        version = release(37) {
+            minorApiLevel = 2
+        }
+    }
 
     defaultConfig {
         applicationId = "com.xm1006.idleguard"
