@@ -3,7 +3,6 @@
     <application
         android:allowBackup="false"
         android:label="IdleGuard"
-        android:description="LSPosed DeviceIdle whitelist guard"
         android:supportsRtl="true"
         android:theme="@android:style/Theme.Material.Light.NoActionBar">
         <activity
